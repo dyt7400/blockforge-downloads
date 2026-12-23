@@ -1,0 +1,509 @@
+[
+  {
+    "slug": "advanced-waypoints-v8-2",
+    "name": "Advanced Waypoints v8.2",
+    "description": "Create, manage and navigate to waypoints in your world. Official page: curseforge.com/minecraft-bedrock/addons/advanced-waypoints",
+    "longDescription": "Create, manage and navigate to waypoints in your world. Official page: curseforge.com/minecraft-bedrock/addons/advanced-waypoints Original uploaded file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested.",
+    "category": "add-ons",
+    "coverImage": "./icons/advanced-waypoints-v8-2.png",
+    "screenshots": [],
+    "minecraftVersion": "1.21.100",
+    "supportedVersions": [
+      "1.21.100+ (manifest minimum)"
+    ],
+    "fileType": ".mcaddon",
+    "fileSize": "90 KB",
+    "version": "8.2.0",
+    "creator": "Endermen76428 & Heartiorn",
+    "fileName": "advanced-waypoints-v8-2.mcaddon",
+    "downloadUrl": "https://github.com/dyt7400/blockforge-downloads/releases/download/mods-v1/advanced-waypoints-v8-2.mcaddon",
+    "installationInstructions": [
+      "Download the original .mcaddon file and back up any world you plan to use.",
+      "Open the downloaded file with Minecraft Bedrock; it imports both the behavior and resource pack.",
+      "In your world settings, activate both packs (enable Beta APIs if the creator requires it).",
+      "Use a version meeting the manifest minimum. If import fails, consult the creator; this original archive has not been modified."
+    ],
+    "tags": [
+      "Bedrock",
+      "add-ons",
+      "1.21.100",
+      "Endermen76428 & Heartiorn"
+    ],
+    "uploadedAt": "2026-10-07",
+    "featured": true,
+    "published": true,
+    "downloadNotice": "Original uploaded file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested."
+  },
+  {
+    "slug": "animated-glowing-ores-v1-8-0",
+    "name": "Animated Glowing Ores",
+    "description": "Ores that glow and animate so they are easier to spot. By @RisabGamerz.",
+    "longDescription": "Ores that glow and animate so they are easier to spot. By @RisabGamerz. Original uploaded file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested.",
+    "category": "texture-packs",
+    "coverImage": "./icons/animated-glowing-ores-v1-8-0.png",
+    "screenshots": [],
+    "minecraftVersion": "1.16.0",
+    "supportedVersions": [
+      "1.16.0+ (manifest minimum)"
+    ],
+    "fileType": ".mcpack",
+    "fileSize": "945 KB",
+    "version": "1.8.0",
+    "creator": "RisabGamerz",
+    "fileName": "animated-glowing-ores-v1-8-0.mcpack",
+    "downloadUrl": "https://github.com/dyt7400/blockforge-downloads/releases/download/mods-v1/animated-glowing-ores-v1-8-0.mcpack",
+    "installationInstructions": [
+      "Download the original .mcpack file.",
+      "Open the downloaded file with Minecraft Bedrock and wait for the import result.",
+      "In your world or global settings, activate the imported resource pack.",
+      "Use a version meeting the manifest minimum. If import fails, consult the creator; this original archive has not been modified."
+    ],
+    "tags": [
+      "Bedrock",
+      "texture-packs",
+      "1.16.0",
+      "RisabGamerz"
+    ],
+    "uploadedAt": "2026-10-07",
+    "featured": true,
+    "published": true,
+    "downloadNotice": "Original uploaded file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested."
+  },
+  {
+    "slug": "bloomy-dynamic-lights-v2-1-3",
+    "name": "Bloomy Dynamic Lights v2.1.3",
+    "description": "Bloom style dynamic lighting for torches and light sources with immersive glow and bloom effects.",
+    "longDescription": "Bloom style dynamic lighting for torches and light sources with immersive glow and bloom effects. Original uploaded file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested.",
+    "category": "add-ons",
+    "coverImage": "./icons/bloomy-dynamic-lights-v2-1-3.png",
+    "screenshots": [],
+    "minecraftVersion": "1.21.50",
+    "supportedVersions": [
+      "1.21.50+ (manifest minimum)"
+    ],
+    "fileType": ".mcaddon",
+    "fileSize": "755 KB",
+    "version": "2.1.3",
+    "creator": "FoxyFall",
+    "fileName": "bloomy-dynamic-lights-v2-1-3.mcaddon",
+    "downloadUrl": "https://github.com/dyt7400/blockforge-downloads/releases/download/mods-v1/bloomy-dynamic-lights-v2-1-3.mcaddon",
+    "installationInstructions": [
+      "Download the original .mcaddon file and back up any world you plan to use.",
+      "Open the downloaded file with Minecraft Bedrock; it imports both the behavior and resource pack.",
+      "In your world settings, activate both packs (enable Beta APIs if the creator requires it).",
+      "Use a version meeting the manifest minimum. If import fails, consult the creator; this original archive has not been modified."
+    ],
+    "tags": [
+      "Bedrock",
+      "add-ons",
+      "1.21.50",
+      "FoxyFall"
+    ],
+    "uploadedAt": "2026-10-07",
+    "featured": true,
+    "published": true,
+    "downloadNotice": "Original uploaded file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested."
+  },
+  {
+    "slug": "custom-weaponv3",
+    "name": "Custom Weapon V3",
+    "description": "BETTER THAN V2",
+    "longDescription": "BETTER THAN V2 Original uploaded .mcpack file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested. The manifest is inside a folder in this archive. Some Minecraft versions may reject this layout; the original file is preserved unchanged.",
+    "category": "texture-packs",
+    "coverImage": "./icons/custom-weaponv3.png",
+    "screenshots": [],
+    "minecraftVersion": "1.20.80",
+    "supportedVersions": [
+      "1.20.80+ (manifest minimum)"
+    ],
+    "fileType": ".mcpack",
+    "fileSize": "6.63 MB",
+    "version": "4.0.0",
+    "creator": "Not specified in pack",
+    "fileName": "Custom_WeaponV3.mcpack",
+    "downloadUrl": "https://github.com/dyt7400/blockforge-downloads/releases/download/mods-v1/Custom_WeaponV3.mcpack",
+    "installationInstructions": [
+      "Download the original .mcpack file and back up any world you plan to use.",
+      "Open the downloaded file with Minecraft Bedrock and wait for the import result.",
+      "In your world settings, activate the imported resource pack.",
+      "Use a version meeting the manifest minimum. If import fails, consult the creator; this original archive has not been modified."
+    ],
+    "tags": [
+      "Bedrock",
+      "texture-packs",
+      "1.20.80"
+    ],
+    "uploadedAt": "2026-10-07",
+    "featured": true,
+    "published": true,
+    "downloadNotice": "Original uploaded .mcpack file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested."
+  },
+  {
+    "slug": "no-fog-ultra-v1-4",
+    "name": "No Fog Ultra v1.4",
+    "description": "No Fog Ultra Texture Pack removes all fog effects to give you a crystal-clear view of your surroundings. Perfect for better visibility, smoother gameplay, and a cleaner Minecraft experience.",
+    "longDescription": "No Fog Ultra Texture Pack removes all fog effects to give you a crystal-clear view of your surroundings. Perfect for better visibility, smoother gameplay, and a cleaner Minecraft experience. Original uploaded .mcpack file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested.",
+    "category": "texture-packs",
+    "coverImage": "./icons/no-fog-ultra-v1-4.png",
+    "screenshots": [],
+    "minecraftVersion": "1.21.80",
+    "supportedVersions": [
+      "1.21.80+ (manifest minimum)"
+    ],
+    "fileType": ".mcpack",
+    "fileSize": "846 KB",
+    "version": "1.4.0",
+    "creator": "Levicraft",
+    "fileName": "No_Fog_Ultra_v1.4.mcpack",
+    "downloadUrl": "https://github.com/dyt7400/blockforge-downloads/releases/download/mods-v1/No_Fog_Ultra_v1.4.mcpack",
+    "installationInstructions": [
+      "Download the original .mcpack file and back up any world you plan to use.",
+      "Open the downloaded file with Minecraft Bedrock and wait for the import result.",
+      "In your world settings, activate the imported resource pack."
+    ],
+    "tags": [
+      "Bedrock",
+      "texture-packs",
+      "1.21.80",
+      "Levicraft"
+    ],
+    "uploadedAt": "2026-10-07",
+    "featured": true,
+    "published": true,
+    "downloadNotice": "Original uploaded .mcpack file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested."
+  },
+  {
+    "slug": "originalsword",
+    "name": "OriginalSword",
+    "description": "By Kyy x Tacz.",
+    "longDescription": "By Kyy x Tacz. Original uploaded .mcpack file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested.",
+    "category": "texture-packs",
+    "coverImage": "./icons/originalsword.png",
+    "screenshots": [],
+    "minecraftVersion": "1.21.0",
+    "supportedVersions": [
+      "1.21.0+ (manifest minimum)"
+    ],
+    "fileType": ".mcpack",
+    "fileSize": "538 KB",
+    "version": "1.0.56",
+    "creator": "Kyy x Tacz",
+    "fileName": "OriginalSWORD.mcpack",
+    "downloadUrl": "https://github.com/dyt7400/blockforge-downloads/releases/download/mods-v1/OriginalSWORD.mcpack",
+    "installationInstructions": [
+      "Download the original .mcpack file and back up any world you plan to use.",
+      "Open the downloaded file with Minecraft Bedrock and wait for the import result.",
+      "In your world settings, activate the imported resource pack."
+    ],
+    "tags": [
+      "Bedrock",
+      "texture-packs",
+      "1.21.0",
+      "Kyy x Tacz"
+    ],
+    "uploadedAt": "2026-10-07",
+    "featured": true,
+    "published": true,
+    "downloadNotice": "Original uploaded .mcpack file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested."
+  },
+  {
+    "slug": "bosya-selection-box-plus-v3",
+    "name": "Bosya's Selection Box Plus+ v3",
+    "description": "An improved block selection outline. Designed by Bosya | TikTok: @b.craft06.",
+    "longDescription": "An improved block selection outline. Designed by Bosya | TikTok: @b.craft06. Original uploaded file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested.",
+    "category": "add-ons",
+    "coverImage": "./icons/bosya-selection-box-plus-v3.png",
+    "screenshots": [],
+    "minecraftVersion": "1.21.60",
+    "supportedVersions": [
+      "1.21.60+ (manifest minimum)"
+    ],
+    "fileType": ".mcaddon",
+    "fileSize": "306 KB",
+    "version": "3.0.1",
+    "creator": "Bosya",
+    "fileName": "bosya-selection-box-plus-v3.mcaddon",
+    "downloadUrl": "https://github.com/dyt7400/blockforge-downloads/releases/download/mods-v1/bosya-selection-box-plus-v3.mcaddon",
+    "installationInstructions": [
+      "Download the original .mcaddon file and back up any world you plan to use.",
+      "Open the downloaded file with Minecraft Bedrock; it imports both the behavior and resource pack.",
+      "In your world settings, activate both packs."
+    ],
+    "tags": [
+      "Bedrock",
+      "add-ons",
+      "1.21.60",
+      "Bosya"
+    ],
+    "uploadedAt": "2026-10-07",
+    "featured": false,
+    "published": true,
+    "downloadNotice": "Original uploaded file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested."
+  },
+  {
+    "slug": "better-bushy-leaves-v2-0-3",
+    "name": "Better Bushy Leaves v2.0.3",
+    "description": "Fuller, bushier leaves with falling leaf particles for every tree. Recommended: pair with a Shader, Vibrant Visuals, or RTX pack for the best experience. By CraftStudio.",
+    "longDescription": "Fuller, bushier leaves with falling leaf particles for every tree. Recommended: pair with a Shader, Vibrant Visuals, or RTX pack for the best experience. By CraftStudio. Original uploaded file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested.",
+    "category": "resource-packs",
+    "coverImage": "./icons/better-bushy-leaves-v2-0-3.png",
+    "screenshots": [],
+    "minecraftVersion": "1.21.50",
+    "supportedVersions": [
+      "1.21.50+ (manifest minimum)"
+    ],
+    "fileType": ".mcpack",
+    "fileSize": "391 KB",
+    "version": "2.0.3",
+    "creator": "CraftStudio",
+    "fileName": "better-bushy-leaves-v2-0-3.mcpack",
+    "downloadUrl": "https://github.com/dyt7400/blockforge-downloads/releases/download/mods-v1/better-bushy-leaves-v2-0-3.mcpack",
+    "installationInstructions": [
+      "Download the original .mcpack file.",
+      "Open the downloaded file with Minecraft Bedrock and wait for the import result.",
+      "In your world or global settings, activate the imported resource pack."
+    ],
+    "tags": [
+      "Bedrock",
+      "resource-packs",
+      "1.21.50",
+      "CraftStudio"
+    ],
+    "uploadedAt": "2026-10-07",
+    "featured": false,
+    "published": true,
+    "downloadNotice": "Original uploaded file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested."
+  },
+  {
+    "slug": "doublehands-5-6-0",
+    "name": "DoubleHands Add-On 5.6.0",
+    "description": "By Areed Elahi. Enables Java off-hand functionality almost exact, real universal offhand for Bedrock.",
+    "longDescription": "By Areed Elahi. Enables Java off-hand functionality almost exact, real universal offhand for Bedrock. Original uploaded file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested.",
+    "category": "add-ons",
+    "coverImage": "./icons/doublehands-5-6-0.png",
+    "screenshots": [],
+    "minecraftVersion": "1.21.120",
+    "supportedVersions": [
+      "1.21.120+ (manifest minimum)"
+    ],
+    "fileType": ".mcaddon",
+    "fileSize": "10.3 MB",
+    "version": "5.6.0",
+    "creator": "Areed Elahi",
+    "fileName": "doublehands-5-6-0.mcaddon",
+    "downloadUrl": "https://github.com/dyt7400/blockforge-downloads/releases/download/mods-v1/doublehands-5-6-0.mcaddon",
+    "installationInstructions": [
+      "Download the original .mcaddon file and back up any world you plan to use.",
+      "Open the downloaded file with Minecraft Bedrock; it imports both the behavior and resource pack.",
+      "In your world settings, activate both packs."
+    ],
+    "tags": [
+      "Bedrock",
+      "add-ons",
+      "1.21.120",
+      "Areed Elahi"
+    ],
+    "uploadedAt": "2026-10-07",
+    "featured": false,
+    "published": true,
+    "downloadNotice": "Original uploaded file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested."
+  },
+  {
+    "slug": "newb-x-future-v16-5",
+    "name": "Newb X Future v16.5",
+    "description": "A Newb shader variant that enhances visuals while keeping performance balanced. Only works with MB Loader (Android), BetterRenderDragon (Windows) or Hynis (iOS).",
+    "longDescription": "A Newb shader variant that enhances visuals while keeping performance balanced. Only works with MB Loader (Android), BetterRenderDragon (Windows) or Hynis (iOS). Requires a shader loader; it will not work in unmodified Minecraft. Source: github.com/1Sekon/newb-x-future.",
+    "category": "shaders",
+    "coverImage": "./icons/newb-x-future-v16-5.png",
+    "screenshots": [],
+    "minecraftVersion": "1.26.50",
+    "supportedVersions": [
+      "1.26.50+ (manifest minimum)"
+    ],
+    "fileType": ".mcpack",
+    "fileSize": "18.9 MB",
+    "version": "0.16.5",
+    "creator": "1Sekon",
+    "fileName": "newb-x-future-v16-5.mcpack",
+    "downloadUrl": "https://github.com/dyt7400/blockforge-downloads/releases/download/mods-v1/newb-x-future-v16-5.mcpack",
+    "installationInstructions": [
+      "Download the original .mcpack file.",
+      "Open with MB Loader (Android), BetterRenderDragon (Windows) or Hynis (iOS).",
+      "Activate the shader pack inside Minecraft."
+    ],
+    "tags": [
+      "Bedrock",
+      "shaders",
+      "1.26.50",
+      "1Sekon"
+    ],
+    "uploadedAt": "2026-10-07",
+    "featured": false,
+    "published": true,
+    "downloadNotice": "Requires a shader loader; it will not work in unmodified Minecraft. Source: github.com/1Sekon/newb-x-future."
+  },
+  {
+    "slug": "samurai-armor",
+    "name": "Samurai armor",
+    "description": "not official, Ikuti semua sosial media Sinkatkun",
+    "longDescription": "not official, Ikuti semua sosial media Sinkatkun Original uploaded .mcpack file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested.",
+    "category": "texture-packs",
+    "coverImage": "./icons/samurai-armor.png",
+    "screenshots": [],
+    "minecraftVersion": "1.21.0",
+    "supportedVersions": [
+      "1.21.0+ (manifest minimum)"
+    ],
+    "fileType": ".mcpack",
+    "fileSize": "133 KB",
+    "version": "1.0.0",
+    "creator": "Sinkatkun",
+    "fileName": "Samurai_Armor.mcpack",
+    "downloadUrl": "https://github.com/dyt7400/blockforge-downloads/releases/download/mods-v1/Samurai_Armor.mcpack",
+    "installationInstructions": [
+      "Download the original .mcpack file and back up any world you plan to use.",
+      "Open the downloaded file with Minecraft Bedrock and wait for the import result.",
+      "In your world settings, activate the imported resource pack."
+    ],
+    "tags": [
+      "Bedrock",
+      "texture-packs",
+      "1.21.0",
+      "Sinkatkun"
+    ],
+    "uploadedAt": "2026-10-07",
+    "featured": false,
+    "published": true,
+    "downloadNotice": "Original uploaded .mcpack file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested."
+  },
+  {
+    "slug": "sneak-and-grow-1-0-1",
+    "name": "Sneak and Grow",
+    "description": "Sneak Grow | Tired of waiting for crops? Just sneak! Instantly grow any plant beneath your feet. Lightweight, lag-free, and survival-friendly. By: Shadowfox6303",
+    "longDescription": "Sneak Grow | Tired of waiting for crops? Just sneak! Instantly grow any plant beneath your feet. Lightweight, lag-free, and survival-friendly. By: Shadowfox6303 Original uploaded .mcpack file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested.",
+    "category": "add-ons",
+    "coverImage": "./icons/sneak-and-grow-1-0-1.png",
+    "screenshots": [],
+    "minecraftVersion": "1.26.20",
+    "supportedVersions": [
+      "1.26.20+ (manifest minimum)"
+    ],
+    "fileType": ".mcpack",
+    "fileSize": "863 KB",
+    "version": "1.0.1",
+    "creator": "Shadowfox6303",
+    "fileName": "Sneak_and_Grow_1.0.1.mcpack",
+    "downloadUrl": "https://github.com/dyt7400/blockforge-downloads/releases/download/mods-v1/Sneak_and_Grow_1.0.1.mcpack",
+    "installationInstructions": [
+      "Download the original .mcpack file and back up any world you plan to use.",
+      "Open the downloaded file with Minecraft Bedrock and wait for the import result.",
+      "In your world settings, activate the imported behavior pack."
+    ],
+    "tags": [
+      "Bedrock",
+      "add-ons",
+      "1.26.20",
+      "Shadowfox6303"
+    ],
+    "uploadedAt": "2026-10-07",
+    "featured": false,
+    "published": true,
+    "downloadNotice": "Original uploaded .mcpack file. Its archive and manifest were inspected; Minecraft import and gameplay have not been tested."
+  },
+  {
+    "slug": "ai-players",
+    "name": "AI Players Add-On",
+    "description": "AI-controlled player companions for your world. By Gamemode One - v1.0.0-rc.1.",
+    "longDescription": "AI-controlled player companions for your world. By Gamemode One - v1.0.0-rc.1. This pack contains a content key used by protected Marketplace-style content, so direct redistribution is not enabled. Please obtain it from the creator's official page.",
+    "category": "add-ons",
+    "coverImage": "./icons/ai-players.png",
+    "screenshots": [],
+    "minecraftVersion": "1.26.1",
+    "supportedVersions": [
+      "1.26.1+ (manifest minimum)"
+    ],
+    "fileType": ".mcaddon",
+    "fileSize": "2.72 MB",
+    "version": "1.0.1",
+    "creator": "Gamemode One",
+    "downloadUrl": null,
+    "installationInstructions": [
+      "Obtain the add-on from Gamemode One's official page; the link is still needed.",
+      "Import it into Minecraft Bedrock and activate both the behavior and resource pack."
+    ],
+    "tags": [
+      "Bedrock",
+      "add-ons",
+      "1.26.1",
+      "Gamemode One"
+    ],
+    "uploadedAt": "2026-10-07",
+    "featured": false,
+    "published": true,
+    "downloadNotice": "This pack contains a content key used by protected Marketplace-style content, so direct redistribution is not enabled. Please obtain it from the creator's official page."
+  },
+  {
+    "slug": "arcane-pulse",
+    "name": "Arcane Pulse+ [ J&A ]",
+    "description": "Made by achippz. Please share the official CurseForge link. Tag TikTok account @achippz if you post a review",
+    "longDescription": "Made by achippz\nPlease share the official CurseForge link.\nTag TikTok account @achippz if you post a review. The creator requests sharing only the official CurseForge link. Direct redistribution is not enabled. The official link has not been supplied.",
+    "category": "texture-packs",
+    "coverImage": "./icons/arcane-pulse.png",
+    "screenshots": [],
+    "minecraftVersion": "1.21.130",
+    "supportedVersions": [
+      "1.21.130+ (manifest minimum)"
+    ],
+    "fileType": ".mcpack",
+    "fileSize": "289 KB",
+    "version": "1.2.4",
+    "creator": "achippz",
+    "downloadUrl": null,
+    "installationInstructions": [
+      "Obtain the pack from achippz's official CurseForge page; the link is still needed.",
+      "Import the resource pack into Minecraft Bedrock and activate it in your world settings."
+    ],
+    "tags": [
+      "Bedrock",
+      "texture-packs",
+      "1.21.130",
+      "achippz"
+    ],
+    "uploadedAt": "2026-10-07",
+    "featured": true,
+    "published": true,
+    "downloadNotice": "The creator requests sharing only the official CurseForge link. Direct redistribution is not enabled. The official link has not been supplied."
+  },
+  {
+    "slug": "viewmodels-v1-4-1",
+    "name": "View Model A&S 1.4.1",
+    "description": "Made By JustPals. Pls Direct Link To CF. If U Want Riview Dont Forget Tag Tiktok @justpals1",
+    "longDescription": "Made By JustPals\nPls Direct Link To CF\nIf U Want Riview Dont Forget Tag Tiktok @justpals1. The creator requests sharing only the official CurseForge link. Direct redistribution is not enabled. The official link has not been supplied.",
+    "category": "texture-packs",
+    "coverImage": "./icons/viewmodels-v1-4-1.png",
+    "screenshots": [],
+    "minecraftVersion": "1.21.120",
+    "supportedVersions": [
+      "1.21.120+ (manifest minimum)"
+    ],
+    "fileType": ".mcpack",
+    "fileSize": "299 KB",
+    "version": "1.0.3",
+    "creator": "JustPals Forger",
+    "downloadUrl": null,
+    "installationInstructions": [
+      "Obtain the pack from the creator's official CurseForge page; the link is still needed.",
+      "The included settings require Actions & Stuff 1.5–1.11. Place this pack above Actions & Stuff."
+    ],
+    "tags": [
+      "Bedrock",
+      "texture-packs",
+      "1.21.120",
+      "JustPals Forger"
+    ],
+    "uploadedAt": "2026-10-07",
+    "featured": false,
+    "published": true,
+    "downloadNotice": "The creator requests sharing only the official CurseForge link. Direct redistribution is not enabled. The official link has not been supplied."
+  }
+]

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Panel — BlockForge</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#141916" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+          </span>
+          <span>BlockForge<span class="brand-dot">.</span></span>
+        </a>
+        <div class="header-actions" style="grid-column: -2 / -1">
+          <a href="./index.html" class="btn btn-sm">View Site →</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container admin-wrap">
+      <div style="margin-bottom: 18px">
+        <h1 style="font-size: 28px">Mobile GitHub Admin</h1>
+        <p style="color: var(--muted-foreground); margin: 6px 0 0; font-size: 13px">
+          Upload Minecraft packs directly from your phone to <strong>dyt7400/blockforge-downloads</strong> (GitHub Releases) — 100% free, zero Supabase quota.
+        </p>
+      </div>
+
+      <!-- 1. GitHub Token -->
+      <section class="panel">
+        <h2>1. Connect GitHub Token (stored only on this phone)</h2>
+        <div class="form-grid">
+          <div class="field wide">
+            <label for="gh-token">Fine-grained GitHub Token (only <code>blockforge-downloads</code> → Contents: Read &amp; Write)</label>
+            <input type="password" id="gh-token" placeholder="github_pat_..." autocomplete="off" />
+          </div>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:12px">
+          <button type="button" class="btn btn-primary btn-sm" id="btn-save-token">Save Token on Device</button>
+          <button type="button" class="btn btn-sm btn-danger" id="btn-clear-token">Clear Token</button>
+          <a class="btn btn-sm" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noreferrer">Create Token ↗</a>
+        </div>
+        <p id="token-status" style="font-size:12px; color:var(--muted-foreground); margin:10px 0 0"></p>
+      </section>
+
+      <!-- 2. Add / Edit Mod -->
+      <section class="panel" id="form-panel">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:12px; flex-wrap:wrap">
+          <h2 style="margin:0" id="form-title">2. Add New Pack</h2>
+          <button type="button" class="btn btn-sm" id="btn-cancel-edit" style="display:none">Cancel Edit</button>
+        </div>
+
+        <div class="form-grid">
+          <div class="field wide">
+            <label for="pack-file">Minecraft File (.mcpack / .mcaddon / .mcworld) — auto-detects name, version &amp; icon</label>
+            <input type="file" id="pack-file" accept=".mcpack,.mcaddon,.mcworld" />
+            <div id="detect-status" style="font-size:12px; color:var(--muted-foreground)"></div>
+          </div>
+
+          <div class="field">
+            <label for="f-name">Name *</label>
+            <input id="f-name" placeholder="My Cool Add-On" />
+          </div>
+          <div class="field">
+            <label for="f-slug">Slug (page URL) *</label>
+            <input id="f-slug" placeholder="my-cool-addon" />
+          </div>
+          <div class="field">
+            <label for="f-category">Category</label>
+            <select id="f-category">
+              <option value="add-ons">Add-ons</option>
+              <option value="mods">Mods</option>
+              <option value="texture-packs">Texture Packs</option>
+              <option value="resource-packs">Resource Packs</option>
+              <option value="shaders">Shaders</option>
+              <option value="maps">Maps</option>
+              <option value="skins">Skins</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-creator">Creator</label>
+            <input id="f-creator" placeholder="Creator name" />
+          </div>
+          <div class="field">
+            <label for="f-mc">Minecraft Version</label>
+            <input id="f-mc" placeholder="1.21.50" />
+          </div>
+          <div class="field">
+            <label for="f-ver">Pack Version</label>
+            <input id="f-ver" placeholder="1.0.0" />
+          </div>
+          <div class="field">
+            <label for="f-type">File Type</label>
+            <select id="f-type">
+              <option value=".mcpack">.mcpack</option>
+              <option value=".mcaddon">.mcaddon</option>
+              <option value=".mcworld">.mcworld</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-size">File Size</label>
+            <input id="f-size" placeholder="2.4 MB" />
+          </div>
+          <div class="field wide">
+            <label for="f-desc">Short Description *</label>
+            <textarea id="f-desc" rows="2" placeholder="Short summary shown on cards"></textarea>
+          </div>
+          <div class="field wide">
+            <label for="f-long">Full Description</label>
+            <textarea id="f-long" rows="4" placeholder="Detailed description shown on the mod page"></textarea>
+          </div>
+          <div class="field wide">
+            <label for="f-tags">Tags (comma separated)</label>
+            <input id="f-tags" placeholder="Bedrock, 1.21.50, survival" />
+          </div>
+          <div class="field wide">
+            <label for="f-url">Or Direct / Creator Download URL (optional if uploading a file above)</label>
+            <input type="url" id="f-url" placeholder="https://github.com/dyt7400/blockforge-downloads/releases/download/mods-v1/..." />
+          </div>
+          <div class="field wide">
+            <label for="f-notice">Download Note (optional)</label>
+            <input id="f-notice" placeholder="e.g. Tested on MC 1.21.50" />
+          </div>
+          <div class="field wide">
+            <label for="cover-file">Cover Image (JPG/PNG/WEBP — optional if pack icon auto-detected)</label>
+            <input type="file" id="cover-file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" />
+            <div style="margin-top:8px; display:flex; align-items:center; gap:12px; flex-wrap:wrap">
+              <img id="cover-preview" class="preview-cover" alt="" style="display:none" />
+              <button type="button" class="btn btn-sm" id="btn-use-icon" style="display:none">Use Detected Pack Icon</button>
+            </div>
+          </div>
+          <div class="field wide" style="flex-direction:row; gap:20px; align-items:center; flex-wrap:wrap; margin-top:4px">
+            <label style="display:flex; align-items:center; gap:8px; color:var(--foreground)"><input type="checkbox" id="f-published" checked style="width:18px; height:18px" /> Published</label>
+            <label style="display:flex; align-items:center; gap:8px; color:var(--foreground)"><input type="checkbox" id="f-featured" style="width:18px; height:18px" /> Featured</label>
+          </div>
+        </div>
+
+        <div id="upload-progress-wrap" style="display:none; margin-top:14px">
+          <div style="display:flex; justify-content:space-between; font-size:12px; color:var(--muted-foreground)">
+            <span id="upload-label">Uploading…</span>
+            <span id="upload-pct">0%</span>
+          </div>
+          <div class="progress-track"><div class="progress-fill" id="upload-bar"></div></div>
+        </div>
+
+        <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap">
+          <button type="button" class="btn btn-primary btn-lg" id="btn-publish">Publish to GitHub</button>
+          <button type="button" class="btn btn-lg" id="btn-reset">Clear Form</button>
+        </div>
+        <div id="admin-status"></div>
+      </section>
+
+      <!-- 3. Existing Packs -->
+      <section class="panel">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:12px">
+          <h2 style="margin:0">Published Packs (<span id="pack-count">0</span>)</h2>
+          <button type="button" class="btn btn-sm" id="btn-refresh">Refresh</button>
+        </div>
+        <div id="pack-list" style="display:flex; flex-direction:column; gap:10px"></div>
+      </section>
+    </main>
+
+    <script src="./admin.js" type="module"></script>
+  </body>
+</html>

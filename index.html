@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BlockForge — Minecraft Bedrock Mods, Add-ons &amp; Texture Packs</title>
+    <meta name="description" content="Download Minecraft Bedrock Edition add-ons, mods, texture packs, shaders, resource packs, and maps with clean original filenames." />
+    <meta name="theme-color" content="#141916" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#/" class="brand" aria-label="BlockForge home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+              <path d="m3.3 7 8.7 5 8.7-5" />
+              <path d="M12 22V12" />
+            </svg>
+          </span>
+          <span>BlockForge<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="#/" data-nav="home">Home</a>
+          <a href="#/browse" data-nav="browse">All Packs</a>
+          <a href="#/category/add-ons" data-nav="add-ons">Add-ons</a>
+          <a href="#/category/texture-packs" data-nav="texture-packs">Textures</a>
+          <a href="#/category/resource-packs" data-nav="resource-packs">Resources</a>
+          <a href="#/saved" data-nav="saved">Saved</a>
+        </nav>
+        <div class="header-actions">
+          <div class="edition-label"><span></span>BEDROCK EDITION</div>
+          <a href="./admin.html" class="btn btn-sm">Admin</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="app"></main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <div>
+          <strong style="color: var(--foreground)">BlockForge</strong> — Free Minecraft Bedrock Hub.
+          Files hosted via GitHub Releases with original filenames preserved.
+        </div>
+        <div class="footer-links">
+          <a href="#/">Home</a>
+          <a href="#/browse">Browse</a>
+          <a href="#/saved">Saved Mods</a>
+          <a href="./admin.html">Admin Panel</a>
+        </div>
+      </div>
+    </footer>
+
+    <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+      <a href="#/" data-nav="home">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2h-4v-6H9v6H5a2 2 0 0 1-2-2z"/></svg>
+        Home
+      </a>
+      <a href="#/browse" data-nav="browse">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        Browse
+      </a>
+      <a href="#/saved" data-nav="saved">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+        Saved
+      </a>
+      <a href="./admin.html">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 21h14"/></svg>
+        Admin
+      </a>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
